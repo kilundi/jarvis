@@ -69,5 +69,5 @@ Engineered by a 17-year-old building a real JARVIS-style assistant.
 ---
 If you have questions, issues, or just want to say hi:
 
-* YouTube: [@FatihMakes](https://www.youtube.com/@FatihMakes)
-* Instagram: [@fatihmakes](https://www.instagram.com/fatihmakes/)
+* YouTube: 
+* Instagram: 
